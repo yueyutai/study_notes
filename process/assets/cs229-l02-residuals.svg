@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="270" viewBox="0 0 620 270" role="img" aria-labelledby="title desc">
+  <title id="title">线性拟合及竖直残差</title>
+  <desc id="desc">五个样本点分布在拟合直线两侧，橙色虚线表示观测值与预测值的竖直差。</desc>
+  <rect width="620" height="270" fill="#fff"/>
+  <path d="M67 30v184h518" fill="none" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M85 197L546 48" fill="none" stroke="#146a63" stroke-width="3"/>
+  <path d="M130 162v20.46 M210 156.6v20.4 M310 87v37.28 M405 93.57V112 M495 46v18.48" fill="none" stroke="#b65a1b" stroke-width="2" stroke-dasharray="4 3"/>
+  <g fill="#243756">
+    <circle cx="130" cy="162" r="4.5"/><circle cx="210" cy="177" r="4.5"/><circle cx="310" cy="87" r="4.5"/><circle cx="405" cy="112" r="4.5"/><circle cx="495" cy="46" r="4.5"/>
+  </g>
+  <g fill="#283348" font-size="14" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="25" y="28">房价 y</text><text x="520" y="239">面积 x</text>
+    <text x="325" y="106" fill="#9b4614">残差</text>
+    <circle cx="90" cy="244" r="4.5" fill="#243756"/><text x="102" y="249">观测值</text>
+    <path d="M173 244h23" stroke="#146a63" stroke-width="3"/><text x="204" y="249">拟合直线</text>
+  </g>
+</svg>
