@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="254" viewBox="0 0 660 254">
+<title>平方映射前后的分类边界</title>
+<rect width="660" height="254" fill="white"/>
+<g font-family="Microsoft YaHei, sans-serif" font-size="15" text-anchor="middle" fill="#20374a">
+<text x="153" y="24">原空间（x₁, x₂）</text><text x="493" y="24">特征空间（x₁², x₂²）</text>
+<path d="M40 137H270M153 40V235M380 40V220H615" stroke="#8393a3" fill="none"/>
+<circle cx="153" cy="137" r="60" stroke="#29445f" stroke-dasharray="5 3" fill="none"/>
+<path d="M380 130L470 220" stroke="#29445f" stroke-width="2"/>
+<text x="510" y="110">x₁² + x₂² = 1</text><text x="319" y="139" font-size="26">→</text><circle cx="165" cy="119" r="5" fill="#047567"/><circle cx="383.6" cy="211.9" r="5" fill="#047567"/><circle cx="117" cy="131" r="5" fill="#047567"/><circle cx="412.4" cy="219.1" r="5" fill="#047567"/><circle cx="160.2" cy="176" r="5" fill="#047567"/><circle cx="381.296" cy="181.975" r="5" fill="#047567"/><circle cx="184.8" cy="105.8" r="5" fill="#047567"/><circle cx="405.281" cy="195.664" r="5" fill="#047567"/><circle cx="127.2" cy="165.8" r="5" fill="#047567"/><circle cx="396.641" cy="199.264" r="5" fill="#047567"/><path d="M240 108.2l6 11h-12Z" fill="#ac4818"/><path d="M569.225 201.004l6 11h-12Z" fill="#ac4818"/><path d="M84 74l6 11h-12Z" fill="#ac4818"/><path d="M499.025 132.775l6 11h-12Z" fill="#ac4818"/><path d="M183 53l6 11h-12Z" fill="#ac4818"/><path d="M402.5 61.900000000000006l6 11h-12Z" fill="#ac4818"/><path d="M106.8 203.6l6 11h-12Z" fill="#ac4818"/><path d="M433.361 82.23100000000002l6 11h-12Z" fill="#ac4818"/><path d="M226.2 164.6l6 11h-12Z" fill="#ac4818"/><path d="M513.956 185.77599999999998l6 11h-12Z" fill="#ac4818"/><path d="M67.80000000000001 146.6l6 11h-12Z" fill="#ac4818"/><path d="M561.476 207.916l6 11h-12Z" fill="#ac4818"/>
+</g></svg>
