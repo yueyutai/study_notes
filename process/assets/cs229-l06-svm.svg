@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img">
+<title>硬间隔支持向量机</title>
+<rect width="640" height="250" fill="#fff"/>
+<g font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#23354b" text-anchor="middle">
+<rect x="240" y="42" width="160" height="165" fill="#e8f3f2"/>
+<path d="M240 42V207M400 42V207" stroke="#506476" stroke-dasharray="6 4"/>
+<path d="M320 42V207" stroke="#23354b" stroke-width="2"/>
+<text x="240" y="28">f = −1</text><text x="320" y="28">f = 0</text><text x="400" y="28">f = 1</text>
+<text x="108" y="28" fill="#09766a">负类</text><text x="533" y="28" fill="#ae511a">正类</text>
+<path d="M240 215H400M240 210v10M400 210v10" stroke="#23354b"/>
+<text x="320" y="240">2 / ‖w‖</text><circle cx="76" cy="85" r="6" fill="#09766a"/><circle cx="140" cy="122" r="6" fill="#09766a"/><circle cx="182" cy="55" r="6" fill="#09766a"/><circle cx="110" cy="178" r="6" fill="#09766a"/><circle cx="203" cy="159" r="6" fill="#09766a"/><circle cx="240" cy="86" r="6" fill="#09766a"/><circle cx="240" cy="86" r="12" fill="none" stroke="#23354b" stroke-width="1.6"/><circle cx="240" cy="173" r="6" fill="#09766a"/><circle cx="240" cy="173" r="12" fill="none" stroke="#23354b" stroke-width="1.6"/><path d="M400 119l8 14h-16Z" fill="#ae511a"/><circle cx="400" cy="127" r="12" fill="none" stroke="#23354b" stroke-width="1.6"/><path d="M462 61l8 14h-16Z" fill="#ae511a"/><path d="M498 138l8 14h-16Z" fill="#ae511a"/><path d="M566 107l8 14h-16Z" fill="#ae511a"/><path d="M452 180l8 14h-16Z" fill="#ae511a"/><path d="M548 42l8 14h-16Z" fill="#ae511a"/>
+</g></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="230" viewBox="0 0 680 230" role="img" aria-labelledby="title">
+  <title id="title">局部回归的高斯权重和逻辑回归的 Sigmoid</title>
+  <rect width="680" height="230" fill="white"/>
+  <g fill="none" stroke="#64748b" stroke-width="1.5">
+    <path d="M42 46v136h268M387 46v136h268"/>
+    <path d="M387 116h134v66" stroke-dasharray="4 4"/>
+  </g>
+  <g fill="none" stroke-width="3">
+    <path d="M42 55 C65 55 79 72 105 109 S153 170 198 179 S251 181 301 182" stroke="#ac551c"/>
+    <path d="M42 55 C83 55 117 67 161 94 S235 148 301 170" stroke="#146a63"/>
+    <path d="M397 179 C454 176 478 157 521 116 S588 56 645 53" stroke="#24477e"/>
+  </g>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#243756">
+    <text x="42" y="29">局部回归的高斯权重</text><text x="387" y="29">逻辑回归的 Sigmoid</text>
+    <text x="20" y="60">1</text><text x="369" y="59">1</text><text x="354" y="121">0.5</text>
+    <text x="36" y="202">0</text><text x="166" y="209">到查询点的距离</text>
+    <text x="517" y="202">0</text><text x="566" y="209">线性分数 z</text>
+    <text x="119" y="147" fill="#ac551c">较小带宽</text><text x="205" y="114" fill="#146a63">较大带宽</text>
+  </g>
+</svg>
